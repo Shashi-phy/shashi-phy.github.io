@@ -8,7 +8,7 @@ date: 2024-01-15
 venue: 'Journal of Energy Storage'
 venue_short: 'J. Energy Storage 77, 109913'
 pub_number: 17
-paperurl: 'https://www.sciencedirect.com/science/article/pii/S2352152X23033121'
+paperurl: 'https://doi.org/10.1016/j.est.2023.109913'
 ---
 
-[Read the paper](https://www.sciencedirect.com/science/article/pii/S2352152X23033121){:target="_blank"}
+[Read the paper](https://doi.org/10.1016/j.est.2023.109913){:target="_blank"}

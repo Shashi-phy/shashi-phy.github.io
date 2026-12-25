@@ -6,7 +6,7 @@ permalink: /publication/2026-mbene-superconductivity
 authors: 'M. Keivanloo, S. B. Mishra, A. Shariatmanesh, M. Sandoghchi, K. Hongo, R. Maezono, E. R. Margine, S. Esmaeili, and M. Khazaei'
 date: 2026-09-24
 venue: 'Journal of Materials Chemistry C'
-venue_short: 'J. Mater. Chem. C'
+venue_short: 'J. Mater. Chem. C 14, 20259'
 pub_number: 34
 paperurl: 'https://doi.org/10.1039/d6tc02460b'
 ---

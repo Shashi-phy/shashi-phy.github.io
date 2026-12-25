@@ -8,7 +8,7 @@ date: 2022-03-15
 venue: 'Applied Physics Letters'
 venue_short: 'Appl. Phys. Lett. 120, 093101'
 pub_number: 13
-paperurl: 'https://aip.scitation.org/doi/10.1063/5.0079032'
+paperurl: 'https://doi.org/10.1063/5.0079032'
 ---
 
-[Read the paper](https://aip.scitation.org/doi/10.1063/5.0079032){:target="_blank"}
+[Read the paper](https://doi.org/10.1063/5.0079032){:target="_blank"}

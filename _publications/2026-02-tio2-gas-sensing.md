@@ -8,7 +8,7 @@ date: 2026-02-15
 venue: 'Materials Science and Engineering: B'
 venue_short: 'Mater. Sci. Eng. B 326, 119210'
 pub_number: 30
-paperurl: 'https://www.sciencedirect.com/science/article/pii/S0921510726000334'
+paperurl: 'https://doi.org/10.1016/j.mseb.2026.119210'
 ---
 
-[Read the paper](https://www.sciencedirect.com/science/article/pii/S0921510726000334){:target="_blank"}
+[Read the paper](https://doi.org/10.1016/j.mseb.2026.119210){:target="_blank"}

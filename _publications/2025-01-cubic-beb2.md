@@ -8,7 +8,7 @@ date: 2025-10-01
 venue: 'Physical Review B'
 venue_short: 'Phys. Rev. B 112, 155206'
 pub_number: 24
-paperurl: 'https://link.aps.org/doi/10.1103/wx8d-6trp'
+paperurl: 'https://doi.org/10.1103/wx8d-6trp'
 ---
 
-[Read the paper](https://link.aps.org/doi/10.1103/wx8d-6trp){:target="_blank"}
+[Read the paper](https://doi.org/10.1103/wx8d-6trp){:target="_blank"}
