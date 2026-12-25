@@ -116,7 +116,7 @@ redirect_from:
              alt="Measured and first-principles Raman spectra of ZrSnS3 with symmetry-labelled phonon modes." />
       </figure>
       <h3 class="highlights__title">Chiral phonons in quasi-1D ZrSnS<sub>3</sub></h3>
-      <p class="highlights__venue"><em>Laser Photonics Rev.</em> (2026, in press)</p>
+      <p class="highlights__venue"><em>arXiv</em>:2608.22700 (2026)</p>
       <p class="highlights__summary">
         First-principles Raman spectra reproduce the measured modes of ZrSnS<sub>3</sub> within a few cm<sup>&minus;1</sup>, and phonon angular-momentum textures near avoided crossings explain the helicity-dependent Raman signatures of chiral phonons in this anisotropic photodetector material.
       </p>
