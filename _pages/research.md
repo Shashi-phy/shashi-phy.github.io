@@ -32,11 +32,12 @@ author_profile: false
         For conventional superconductors that remain well within the Migdal regime — such as Na-intercalated graphite — I combine stability searches with full Eliashberg-level electron–phonon calculations to chart a stability-superconductivity map that guides experimental synthesis.
       </p>
       <p>
-        Most recently, I tested these corrections side by side across seven hydrides, from H<sub>3</sub>S, YH<sub>6</sub>, and YH<sub>9</sub> at megabar pressures to ambient-pressure PdH/D/T, and introduced two diagnostics, the anharmonic renormalization <em>A</em><sub>&lambda;</sub> and the vertex ratio <em>R</em><sub>V</sub>, that identify which approximation limits a given T<sub>c</sub> prediction. The same corrections matter beyond hydrides: in the noncentrosymmetric superconductor NbReSi, anharmonicity and vertex corrections together bring T<sub>c</sub> and the gap into agreement with experiment. With collaborators, I also study two-dimensional MXene and MBene superconductors, where phonon-mediated pairing coexists with nontrivial band topology.
+        Most recently, I tested these corrections side by side across seven hydrides, from H<sub>3</sub>S, YH<sub>6</sub>, and YH<sub>9</sub> at megabar pressures to ambient-pressure PdH/D/T, and introduced two diagnostics, the anharmonic renormalization <em>A</em><sub>&lambda;</sub> and the vertex ratio <em>R</em><sub>V</sub>, that identify which approximation limits a given T<sub>c</sub> prediction. The same corrections matter beyond hydrides: in the noncentrosymmetric superconductor NbReSi, anharmonicity and vertex corrections together bring T<sub>c</sub> and the gap into agreement with experiment. I also study two-dimensional superconductors: MXenes, with predicted T<sub>c</sub> up to 52 K, and MBenes, where phonon-mediated pairing coexists with nontrivial band topology.
       </p>
       <ul class="projects__refs">
         <li><a href="https://arxiv.org/abs/2608.14949" target="_blank" rel="noopener">Anharmonicity and nonadiabaticity in hydride superconductors</a> &middot; <em>arXiv</em>:2608.14949 (2026).</li>
         <li><a href="https://arxiv.org/abs/2609.30564" target="_blank" rel="noopener">Superconductivity in noncentrosymmetric NbReSi: beyond harmonic and adiabatic limits</a> &middot; <em>arXiv</em>:2609.30564 (2026).</li>
+        <li><a href="https://doi.org/10.1038/s41524-026-02245-0" target="_blank" rel="noopener">High-<em>T</em><sub>c</sub> superconductivity in functionalized out-of-plane ordered double transition metal MXenes</a> &middot; <em>npj Comput. Mater.</em> <strong>12</strong>, 382 (2026).</li>
         <li><a href="https://doi.org/10.1039/d6tc02460b" target="_blank" rel="noopener">Superconductivity and band topology in functionalized 2D hexagonal MBenes</a> &middot; <em>J. Mater. Chem. C</em> <strong>14</strong>, 20259 (2026).</li>
         <li><a href="https://doi.org/10.1038/s41524-025-01818-9" target="_blank" rel="noopener">Electron-phonon vertex correction effect in superconducting H<sub>3</sub>S</a> &middot; <em>npj Comput. Mater.</em> <strong>11</strong>, 342 (2025).</li>
         <li><a href="https://doi.org/10.1002/andp.202500553" target="_blank" rel="noopener">Nonadiabatic and anharmonic effects in high-pressure H<sub>3</sub>S and D<sub>3</sub>S</a> &middot; <em>Ann. Phys.</em> <strong>538</strong>, e00553 (2026).</li>
@@ -77,9 +78,12 @@ author_profile: false
     <article class="projects__item">
       <h3>Energy materials and catalysis</h3>
       <p>
-        Parallel to the quantum-materials program, we design two-dimensional anodes and cathodes for next-generation batteries (Si<sub>2</sub>BN, graphyne, graphdiyne) and model catalytic processes on oxide surfaces and heterointerfaces. The goal is an atomistic account of capacity, diffusion, and surface reactivity that experiment can act on.
+        Parallel to the quantum-materials program, we design two-dimensional anodes and cathodes for next-generation batteries (Si<sub>2</sub>BN, graphyne, graphdiyne) and model catalytic processes on oxide surfaces and heterointerfaces. The goal is an atomistic account of capacity, diffusion, and surface reactivity that experiment can act on. Recent work covers photo-excited defects in CeO<sub>2</sub> for CO<sub>2</sub> photoreduction, CeO<sub>2</sub>/g-C<sub>3</sub>N<sub>4</sub> heterojunctions for photocatalytic hydrogen evolution, and halogen-doped ZnO nanorods for photoelectrochemical water oxidation.
       </p>
       <ul class="projects__refs">
+        <li><a href="https://doi.org/10.1002/adfm.202513933" target="_blank" rel="noopener">Defects dynamics in photo-excited CeO<sub>2</sub> and their influence on CO<sub>2</sub> photoreduction</a> &middot; <em>Adv. Funct. Mater.</em> <strong>36</strong>, e13933 (2026).</li>
+        <li><a href="https://doi.org/10.1021/acsami.5c10272" target="_blank" rel="noopener">Electrostatic self-assembly driven heterojunction of CeO<sub>2</sub>/g-C<sub>3</sub>N<sub>4</sub> nanosheets for efficient photocatalytic hydrogen evolution</a> &middot; <em>ACS Appl. Mater. Interfaces</em> <strong>17</strong>, 48941 (2025).</li>
+        <li><a href="https://doi.org/10.1021/acs.jpcc.4c03718" target="_blank" rel="noopener">Hydrothermally grown halogen-doped ZnO nanorods for photoelectrochemical water oxidation: experimental and DFT insights</a> &middot; <em>J. Phys. Chem. C</em> <strong>128</strong>, 18711 (2024).</li>
         <li><a href="https://doi.org/10.1021/acsaem.1c01164" target="_blank" rel="noopener">Graphdiyne — a promising cathode material for aluminium dual-ion batteries</a> &middot; <em>ACS Appl. Energy Mater.</em> <strong>4</strong>, 7786 (2021).</li>
         <li><a href="https://doi.org/10.1021/acsanm.0c01747" target="_blank" rel="noopener">Si<sub>2</sub>BN nanosheets as anode materials for magnesium-ion batteries</a> &middot; <em>ACS Appl. Nano Mater.</em> <strong>3</strong>, 9055 (2020).</li>
         <li><a href="https://doi.org/10.1016/j.apsusc.2020.147330" target="_blank" rel="noopener">Facet-dependent catalytic activity of anatase TiO<sub>2</sub> for CO<sub>2</sub></a> &middot; <em>Appl. Surf. Sci.</em> <strong>531</strong>, 147330 (2020).</li>
@@ -102,7 +106,7 @@ author_profile: false
     </div>
     <div class="themes__tile">
       <h3>EPWpy</h3>
-      <p>Python workflow automation layer over EPW and Quantum ESPRESSO, built with collaborators at the Oden Institute, UT Austin. Abstracts many-body workflows (transport, superconductivity, optics) into reproducible scripts.</p>
+      <p>Python workflow automation layer over EPW and Quantum ESPRESSO, built with collaborators at the Oden Institute, UT Austin.</p>
     </div>
   </div>
 </section>
