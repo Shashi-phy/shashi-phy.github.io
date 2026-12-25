@@ -31,7 +31,7 @@ redirect_from:
 <section class="home__about" aria-labelledby="about-heading">
   <h2 id="about-heading">About</h2>
   <p>
-    I am a theoretical condensed matter physicist and computational materials scientist with expertise in first-principles simulations, many-body theory, and high-performance computing. My work focuses on understanding quantum materials through electron-phonon interactions, with particular interests in superconductivity beyond the Migdal approximation, transport in topological semimetals, and light-induced magnetic phenomena in metals. I am also a contributor to the open-source EPW code, where I have implemented electron-phonon vertex corrections and efficient two-level MPI parallelization strategies for superconductivity.
+    I am a theoretical condensed matter physicist working at the intersection of first-principles simulations, many-body theory, and high-performance computing. My research explores how microscopic interactions give rise to emergent phenomena in quantum materials, with a particular focus on superconductivity beyond the Migdal approximation, transport in topological semimetals, and light-induced magnetism in metals. I am also interested in unconventional superconductivity in high-<em>T</em><sub>c</sub> and noncentrosymmetric superconductors. I contribute to the development of the open-source <strong>EPW</strong> code, where I have implemented electron–phonon vertex corrections and efficient two-level MPI parallelization for superconductivity calculations.
   </p>
 </section>
 

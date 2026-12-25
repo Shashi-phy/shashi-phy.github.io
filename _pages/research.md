@@ -93,7 +93,7 @@ author_profile: false
   <div class="themes">
     <div class="themes__tile">
       <h3>EPW — Electron-Phonon Wannier</h3>
-      <p>Core developer. Contributed the electron-phonon vertex correction implementation, a Berry curvature implementation for topological transport, and a two-level MPI parallelization that scales superconductivity calculations to dense <strong>k</strong>/<strong>q</strong>-grids.</p>
+      <p>Contributed the electron-phonon vertex correction implementation, a Berry curvature implementation for topological transport, and a two-level MPI parallelization that scales superconductivity calculations to dense <strong>k</strong>/<strong>q</strong>-grids.</p>
     </div>
     <div class="themes__tile">
       <h3>WannierBerri</h3>

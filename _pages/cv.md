@@ -46,8 +46,7 @@ redirect_from:
   <div class="cv-entry">
     <div class="cv-entry__head"><strong>Assistant Research Scientist</strong><span class="cv-entry__date">March 2026 – Present</span></div>
     <div class="cv-entry__body">
-      Department of Electrical &amp; Computer Engineering, University of Maryland, College Park, MD<br>
-      <em>Working with:</em> Prof. Thomas E. Murphy
+      Department of Electrical &amp; Computer Engineering, University of Maryland, College Park, MD
     </div>
   </div>
   <div class="cv-entry">
@@ -58,7 +57,6 @@ redirect_from:
       <ul>
         <li>Developed vertex corrections for electron–phonon interactions beyond the Migdal approximation.</li>
         <li>Investigated phonon-limited transport in Weyl semimetals (TaAs family).</li>
-        <li>Core developer on the EPW (Electron-Phonon Wannier) code.</li>
       </ul>
     </div>
   </div>
@@ -177,7 +175,7 @@ redirect_from:
 <section aria-labelledby="software-heading">
   <h2 id="software-heading">Scientific software and method development</h2>
   <ul class="cv-list">
-    <li><strong>EPW</strong> — first-principles vertex corrections to Migdal–Eliashberg theory; Berry-curvature corrections to Boltzmann transport, Weyl-node identification, and adaptive Berry-curvature sampling; two-level MPI parallelization of anisotropic superconductivity calculations; documentation and tutorials.</li>
+    <li><strong>EPW</strong> — first-principles vertex corrections to Migdal–Eliashberg theory; Berry-curvature corrections to Boltzmann transport, Weyl-node identification, and adaptive Berry-curvature sampling; two-level MPI parallelization of anisotropic superconductivity calculations.</li>
     <li><strong>WannierBerri</strong> — gauge-invariant first-principles theory of the inverse Faraday effect in metals.</li>
     <li><strong>EPWpy</strong> — co-development of automated workflows for electron–phonon interactions and superconductivity.</li>
   </ul>
