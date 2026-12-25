@@ -21,7 +21,6 @@ redirect_from:
       University of Maryland, College Park
     </p>
     <ul class="home__links">
-      <li><a href="mailto:shashi13@umd.edu">Email</a></li>
       <li><a href="https://scholar.google.com/citations?user=yLSyEkoAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google&nbsp;Scholar</a></li>
       <li><a href="https://orcid.org/0000-0002-6361-3379" target="_blank" rel="noopener">ORCID</a></li>
       <li><a href="https://gitlab.com/Shashi-phy" target="_blank" rel="noopener">GitLab</a></li>
@@ -100,7 +99,7 @@ redirect_from:
              alt="Measured and first-principles Raman spectra of ZrSnS3 with symmetry-labelled phonon modes." />
       </figure>
       <h3 class="highlights__title">Chiral phonons in quasi-1D ZrSnS<sub>3</sub></h3>
-      <p class="highlights__venue"><em>arXiv</em>:2608.22700 (2026)</p>
+      <p class="highlights__venue"><em>Laser Photonics Rev.</em> (2026, in press)</p>
       <p class="highlights__summary">
         First-principles Raman spectra reproduce the measured modes of ZrSnS<sub>3</sub> within a few cm<sup>&minus;1</sup>, and phonon angular-momentum textures near avoided crossings explain the helicity-dependent Raman signatures of chiral phonons in this anisotropic photodetector material.
       </p>
@@ -508,7 +507,6 @@ redirect_from:
 
 <section id="contact" class="home__contact contact" aria-labelledby="contact-heading">
   <h2 id="contact-heading">Contact</h2>
-  <p><a href="mailto:shashi13@umd.edu">Email</a></p>
   <p>Department of Electrical &amp; Computer Engineering<br>
   University of Maryland, College Park, MD 20742</p>
 </section>
