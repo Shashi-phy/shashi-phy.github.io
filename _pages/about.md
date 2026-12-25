@@ -31,7 +31,7 @@ redirect_from:
 <section class="home__about" aria-labelledby="about-heading">
   <h2 id="about-heading">About</h2>
   <p>
-    I am a theoretical condensed matter physicist working at the intersection of first-principles simulations, many-body theory, and high-performance computing. My research explores how microscopic interactions give rise to emergent phenomena in quantum materials, with a particular focus on superconductivity beyond the Migdal approximation, transport in topological semimetals, and light-induced magnetism in metals. I am also interested in unconventional superconductivity in high-<em>T</em><sub>c</sub> and noncentrosymmetric superconductors. I contribute to the development of the open-source <strong>EPW</strong> code, where I have implemented electron–phonon vertex corrections and efficient two-level MPI parallelization for superconductivity calculations.
+    I am a theoretical condensed matter physicist working at the intersection of first-principles simulations, many-body theory, and high-performance computing. My research explores how microscopic interactions give rise to emergent phenomena in quantum materials, with a particular focus on superconductivity beyond the Migdal approximation, transport in topological semimetals, and light-induced magnetism in metals. I am also interested in unconventional superconductivity in high-<em>T</em><sub>c</sub> and noncentrosymmetric superconductors. I contribute to the development of the open-source EPW code, where I have implemented electron–phonon vertex corrections and efficient two-level MPI parallelization for superconductivity calculations.
   </p>
 </section>
 
@@ -41,6 +41,23 @@ redirect_from:
   <div class="slider" aria-label="Research highlights carousel">
     <button type="button" class="slider__btn slider__btn--prev" data-slider-prev aria-label="Previous highlights">&lsaquo;</button>
     <div class="slider__track" data-slider-track role="list">
+
+    <article class="highlights__card" role="listitem">
+      <figure class="highlights__figure">
+        <img src="{{ site.baseurl }}/images/featured/orbital-ife-schematic.png"
+             alt="Schematic of the self-rotation and itinerant contributions to light-induced orbital magnetization in a metal." />
+      </figure>
+      <h3 class="highlights__title">Orbital inverse Faraday effect in metals</h3>
+      <p class="highlights__venue"><em>arXiv</em>:2612.00635 (2026)</p>
+      <p class="highlights__summary">
+        A gauge-covariant theory of light-induced orbital magnetization, built on the modern theory of orbital magnetization and applied to 29 nonmagnetic transition-metal phases &mdash; the orbital response can exceed the spin response by up to three orders of magnitude, with the itinerant contribution dominating in most phases.
+      </p>
+      <a class="highlights__doi"
+         href="https://arxiv.org/abs/2612.00635"
+         target="_blank" rel="noopener">
+        Read the paper &rarr;
+      </a>
+    </article>
 
     <article class="highlights__card" role="listitem">
       <figure class="highlights__figure">

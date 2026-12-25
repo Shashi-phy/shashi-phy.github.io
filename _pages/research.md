@@ -67,6 +67,7 @@ author_profile: false
       </p>
       <ul class="projects__refs">
         <li><a href="https://arxiv.org/abs/2608.22700" target="_blank" rel="noopener">Chiral phonons and giant anisotropic photoresponse in quasi-1D ZrSnS<sub>3</sub></a> &middot; <em>arXiv</em>:2608.22700 (2026).</li>
+        <li><a href="https://arxiv.org/abs/2612.00635" target="_blank" rel="noopener">Orbital contribution to the inverse Faraday effect of metals from the modern theory of orbital magnetization</a> &middot; <em>arXiv</em>:2612.00635 (2026).</li>
         <li><a href="https://doi.org/10.1103/PhysRevB.111.174413" target="_blank" rel="noopener">Inverse Faraday effect in 3<em>d</em>, 4<em>d</em>, and 5<em>d</em> transition metals</a> &middot; <em>Phys. Rev. B</em> <strong>111</strong>, 174413 (2025).</li>
         <li><a href="https://link.aps.org/doi/10.1103/PhysRevMaterials.7.125202" target="_blank" rel="noopener">Transient ellipsometry of the specular inverse Faraday effect</a> &middot; <em>Phys. Rev. Mater.</em> <strong>7</strong>, 125202 (2023).</li>
         <li><a href="https://doi.org/10.1103/PhysRevB.107.214432" target="_blank" rel="noopener">Spin contribution to the inverse Faraday effect of nonmagnetic metals</a> &middot; <em>Phys. Rev. B</em> <strong>107</strong>, 214432 (2023).</li>
